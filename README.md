@@ -5,24 +5,23 @@ It includes lab exercises, experiments, and comparative studies of algorithms us
 
 The notebooks gradually cover ML fundamentals, data preprocessing, visualization, model building, and evaluation.
 
-ML-Lab-Notebooks/
-│── data/
-│   ├── advertising.csv       # Advertising dataset for regression analysis
-│   ├── Iris.csv              # Classic Iris flower dataset for classification
-│   ├── dataset1.csv          # Additional dataset
-│
-│── notebooks/
-│   ├── All_classifiers.ipynb # Comparison of multiple ML classifiers
-│   ├── Lab1.ipynb            # Introductory lab notebook
-│   ├── Lab2.ipynb
-│   ├── Lab3.ipynb
-│   ├── Lab4.ipynb
-│   ├── Lab5.ipynb
-│   ├── Lab6.ipynb
-│
-│── requirements.txt          # Python dependencies
-│── README.md                 # Project documentation
-│── .gitignore                # Ignored files/folders
+data
+
+advertising.csv → Advertising dataset
+Iris.csv → Iris dataset
+dataset1.csv → Additional dataset
+
+notebooks
+
+All_classifiers.ipynb → Compare ML classifiers
+Lab1.ipynb → Lab 1: Intro & basics
+Lab2.ipynb → Lab 2: Preprocessing & EDA
+Lab3.ipynb → Lab 3: Regression models
+Lab4.ipynb → Lab 4: Classification models
+Lab5.ipynb → Lab 5: Model evaluation
+Lab6.ipynb → Lab 6: Advanced ML topics
+
+README.md → Project documentation
 
 🧑‍💻 Notebooks Overview
 🔹 Lab Series
